@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas>=2.2
+numpy
+plotly>=5.20
+joblib
+xgboost
+scikit-learn
+plotly-graph-objects
